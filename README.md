@@ -1,7 +1,7 @@
 ```text                                        
                            ... .:.                 MOHAMMED ABSHIR
                      .-+++**####***++=.            
-                   .:+######%%%%%%%####*+-.        Status: ....................... CS Student @ Egerton University
+                   .:+######%%%%%%%####*+-.        Status: ....................... OnSite: Under Contract Employment
                  .+######%%%%%%%%%%%%%%%%#*.       OS: ........................... Wndows 11, Arch Linux
                 -*#%%%%%#*+==--=+++*#%%%%%%#+:     Editor: ....................... VS Code,
               .*%%%%%#=-::--==-:::-==+*##%@%%#-    Database IDE: ................. DBeaver
